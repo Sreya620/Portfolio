@@ -13,7 +13,7 @@ export default function Home() {
         <div>
 
           <p className="text-[#FF7565] text-lg font-semibold mb-5">
-            Hello, Welcome to my Portfolio
+            Hello, Welcome to my Portfolio!
           </p>
 
           <h1 className="text-5xl md:text-6xl font-bold leading-tight mb-4">
